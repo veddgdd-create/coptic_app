@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1095677179514",
+    "project_id": "buy-it-fc61d",
+    "storage_bucket": "buy-it-fc61d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095677179514:android:280315ce8bdd979764edc3",
+        "android_client_info": {
+          "package_name": "com.example.coptic_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd5K88sAm2xRLaTF-fXrY58JF3-Th-19Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095677179514:android:8ad5acbccb457ffb64edc3",
+        "android_client_info": {
+          "package_name": "com.orthodox.coptic_church_companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd5K88sAm2xRLaTF-fXrY58JF3-Th-19Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
